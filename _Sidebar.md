@@ -1,4 +1,4 @@
-Public API接口
+# Public API接口
 (REST)
 
 ***
@@ -12,7 +12,12 @@ Public API接口
 * 成交历史
 * 行情接口
 
-<pre>V2.0接口 交易接口</pre>
+# 交易接口
+(REST)
+
+***
+
+<pre>V2.0接口 </pre>
 
 * 挂单列表
 * 已成交订单列表
