@@ -1,4 +1,4 @@
-# Public API接口
+# API接口列表
 (REST)
 
 ***
@@ -15,15 +15,6 @@
 * [成交历史](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#%E6%88%90%E4%BA%A4%E5%8E%86%E5%8F%B2)
 
 * [交易深度](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#%E4%BA%A4%E6%98%93%E6%B7%B1%E5%BA%A6)
-
-
-
-# 交易接口
-(REST)
-
-***
-
-<pre>V2.0接口 </pre>
 
 * [挂单列表](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#%E7%94%A8%E6%88%B7%E6%8C%82%E5%8D%95%E5%88%97%E8%A1%A8)
 
