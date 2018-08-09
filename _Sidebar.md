@@ -9,6 +9,8 @@
 
 * [创建请求](https://github.com/Bztmom/bztCra/wiki#api-%E7%94%B3%E8%AF%B7)
 
+* [签名说明](https://github.com/Bztmom/bztCra/wiki/%E7%AD%BE%E5%90%8D%E8%AF%B4%E6%98%8E)
+
 * [聚合行情](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#%E8%8E%B7%E5%8F%96%E8%81%9A%E5%90%88%E8%A1%8C%E6%83%85%E5%88%97%E8%A1%A8)
 
 * [symbol列表](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#symbol%E5%88%97%E8%A1%A8)
@@ -26,5 +28,5 @@
 
 * [创建挂单](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#%E5%88%9B%E5%BB%BA%E8%AE%A2%E5%8D%95)
 
-
+* [错误代码](https://github.com/Bztmom/bztCra/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 ***
