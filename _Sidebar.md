@@ -1,5 +1,4 @@
-# API接口列表
-(REST)
+# REST API接口列表
 
 ***
 
